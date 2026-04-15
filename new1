@@ -1,0 +1,8 @@
+#include <stdio.h> // Standard Input-Output library
+
+int main() {
+    // printf() is used to display text on the screen
+    printf("Hello, World!\n"); 
+    
+    return 0; // Indicates the program finished successfully
+}
